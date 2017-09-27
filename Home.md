@@ -1,1 +1,16 @@
-Welcome to the meetings-notes wiki!
+===
+TEMPLATE
+===
+
+# Agenda
+
+
+# Done
+
+
+
+# Not Done
+
+
+
+# Summary
